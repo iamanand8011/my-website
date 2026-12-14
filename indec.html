@@ -1,0 +1,771 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Overview &amp; Analytics — TalentBridge HR</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c5f54fca38bbfb9a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#146C2E',
+        'on-success': '#FFFFFF',
+        'success-container': '#D3F4DC',
+        'on-success-container': '#0B461C',
+        'warning': '#8A4F00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE4C2',
+        'on-warning-container': '#5C3300',
+        'whatsapp': '#0F7B43',
+        'on-whatsapp': '#FFFFFF',
+        'light-primary': '#004369',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#005B8D',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#5D5B7D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DAD6FE',
+        'light-on-secondary-container': '#2F2D4C',
+        'light-tertiary': '#633300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#844703',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#690005',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#191B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D8D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FE',
+        'light-surface-container': '#ECEDF9',
+        'light-surface-container-high': '#E7E7F3',
+        'light-surface-container-highest': '#E1E2ED',
+        'light-on-surface': '#191B23',
+        'light-surface-variant': '#DDE3EC',
+        'light-on-surface-variant': '#41474F',
+        'light-outline': '#717880',
+        'light-outline-variant': '#C0C7D0',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#EFF0FC',
+        'light-inverse-primary': '#95CCFF',
+        'dark-primary': '#95CCFF',
+        'dark-on-primary': '#003352',
+        'dark-primary-container': '#005B8D',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#C6C2EA',
+        'dark-on-secondary': '#2F2D4C',
+        'dark-secondary-container': '#4A4869',
+        'dark-on-secondary-container': '#E3DFFF',
+        'dark-tertiary': '#FFB77C',
+        'dark-on-tertiary': '#4D2600',
+        'dark-tertiary-container': '#844703',
+        'dark-on-tertiary-container': '#FFEDE2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E1E2ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#363942',
+        'dark-surface-container-lowest': '#0B0E16',
+        'dark-surface-container-low': '#191B23',
+        'dark-surface-container': '#1D1F28',
+        'dark-surface-container-high': '#272A32',
+        'dark-surface-container-highest': '#32343D',
+        'dark-on-surface': '#E1E2ED',
+        'dark-surface-variant': '#41474F',
+        'dark-on-surface-variant': '#C0C7D0',
+        'dark-outline': '#8B919A',
+        'dark-outline-variant': '#41474F',
+        'dark-inverse-surface': '#E1E2ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#156395',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Slabo 13px"', 'sans-serif'],
+        'headline': ['"Slabo 13px"', 'sans-serif'],
+        'title': ['"AR One Sans"', 'sans-serif'],
+        'body': ['"AR One Sans"', 'sans-serif'],
+        'label': ['"AR One Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=AR+One+Sans:wght@400..700&amp;family=Slabo+13px&amp;family=Spline+Sans+Mono:wght@400..600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Shared App Shell: Left Navigation Rail -->
+    <aside id="app-sidebar" class="hidden lg:flex lg:flex-col lg:w-64 lg:shrink-0 min-h-screen border-r border-light-outline-variant bg-light-surface-container-lowest">
+      <div class="px-4 py-4 border-b border-light-outline-variant flex items-center gap-3">
+        <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">badge</span>
+        </div>
+        <div class="min-w-0">
+          <div class="font-headline text-title-lg text-light-on-surface leading-tight" data-design-text-token="title-lg"> HR Talent Pool</div>
+          <div class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Recruitment Ops</div>
+        </div>
+      </div>
+
+      <nav class="flex-1 p-3 flex flex-col gap-1" aria-label="Primary Navigation">
+        <a href="../candidate-registration/CandidateRegistration.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">person_add</span>
+          <span data-design-text-token="label-lg" class="text-label-lg">Registration</span>
+        </a>
+        <a href="../hr-verification/HrVerificationDashboard.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">fact_check</span>
+          <span data-design-text-token="label-lg" class="text-label-lg">HR Verification</span>
+        </a>
+        <a href="../virtual-interviews/VirtualInterviewScheduling.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">video_call</span>
+          <span data-design-text-token="label-lg" class="text-label-lg">Virtual Interviews</span>
+        </a>
+        <a href="../fo-performance/FoPerformanceDashboard.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">leaderboard</span>
+          <span data-design-text-token="label-lg" class="text-label-lg">FO Performance</span>
+        </a>
+        <a href="../admin-overview/AdminDashboard.html" aria-current="page" class="flex items-center gap-3 px-3 py-2 rounded bg-light-primary text-light-on-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">analytics</span>
+          <span data-design-text-token="label-lg" class="text-label-lg">Admin Overview</span>
+        </a>
+      </nav>
+
+      <div class="p-3 border-t border-light-outline-variant bg-light-surface-container-low">
+        <div class="flex items-center gap-2 text-body-sm text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">admin_panel_settings</span>
+          <span data-design-text-token="body-sm">Full Audit &amp; RBAC Active</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Shared Top Header -->
+      <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant px-4 lg:px-6 py-3 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3 min-w-0">
+          <button type="button" onclick="toggleMobileNav()" aria-label="Toggle navigation" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant text-light-on-surface">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+          <div class="min-w-0">
+            <h1 class="font-headline text-headline-md text-light-on-surface truncate" data-design-text-token="headline-md">Admin Overview &amp; Analytics</h1>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <select id="admin-month-filter" onchange="renderAdminData()" class="px-2.5 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-sm text-light-on-surface" aria-label="Filter by month">
+            <option value="2026-12" selected>December 2026</option>
+            <option value="2026-11">November 2026</option>
+            <option value="2026-10">October 2026</option>
+            <option value="ALL">All Months</option>
+          </select>
+          <select id="admin-branch-filter" onchange="renderAdminData()" class="px-2.5 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-sm text-light-on-surface" aria-label="Filter by region">
+            <option value="ALL">All Regions</option>
+            <option value="Andheri West">Andheri West</option>
+            <option value="Pune Central">Pune Central</option>
+            <option value="Thane Hub">Thane Hub</option>
+            <option value="Navi Mumbai">Navi Mumbai</option>
+          </select>
+          <button type="button" id="admin-auth-btn" onclick="handleAuthButton()" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface text-label-sm hover:bg-light-surface-container" data-design-text-token="label-sm">
+            <span id="admin-auth-icon" class="material-symbols-outlined text-title-sm text-warning" aria-hidden="true">lock</span>
+            <span id="admin-auth-label">Admin Login</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Mobile Nav Drawer -->
+      <div id="mobile-nav" hidden class="lg:hidden border-b border-light-outline-variant bg-light-surface-container-lowest p-3 flex flex-col gap-1">
+        <a href="../candidate-registration/CandidateRegistration.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant text-label-lg">Registration</a>
+        <a href="../hr-verification/HrVerificationDashboard.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant text-label-lg">HR Verification</a>
+        <a href="../virtual-interviews/VirtualInterviewScheduling.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant text-label-lg">Virtual Interviews</a>
+        <a href="../fo-performance/FoPerformanceDashboard.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant text-label-lg">FO Performance</a>
+        <a href="../admin-overview/AdminDashboard.html" class="flex items-center gap-3 px-3 py-2 rounded bg-light-primary text-light-on-primary text-label-lg">Admin Overview</a>
+      </div>
+
+      <main class="flex-1 p-4 lg:p-6 max-w-7xl w-full mx-auto flex flex-col gap-5">
+        <!-- 12 Summary Cards -->
+        <section class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 items-stretch" aria-label="System Summary Metrics">
+          <article class="p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col justify-between gap-1">
+            <span class="text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Total Registered</span>
+            <p id="kpi-reg" class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">128</p>
+          </article>
+          <article class="p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col justify-between gap-1">
+            <span class="text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Duplicate Candidates</span>
+            <p id="kpi-dup" class="font-headline text-headline-lg text-warning tabular-nums" data-design-text-token="headline-lg">9</p>
+          </article>
+          <article class="p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col justify-between gap-1">
+            <span class="text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">HR Verification Pending</span>
+            <p id="kpi-pend" class="font-headline text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">21</p>
+          </article>
+          <article class="p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col justify-between gap-1">
+            <span class="text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">HR Verified</span>
+            <p id="kpi-ver" class="font-headline text-headline-lg text-success tabular-nums" data-design-text-token="headline-lg">107</p>
+          </article>
+
+          <article class="p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col justify-between gap-1">
+            <span class="text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Equifax Pass</span>
+            <p id="kpi-eqp" class="font-headline text-headline-lg text-success tabular-nums" data-design-text-token="headline-lg">86</p>
+          </article>
+          <article class="p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col justify-between gap-1">
+            <span class="text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Equifax Fail</span>
+            <p id="kpi-eqf" class="font-headline text-headline-lg text-light-error tabular-nums" data-design-text-token="headline-lg">9</p>
+          </article>
+          <article class="p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col justify-between gap-1">
+            <span class="text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Candidates Selected</span>
+            <p id="kpi-sel" class="font-headline text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">95</p>
+          </article>
+          <article class="p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col justify-between gap-1">
+            <span class="text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Candidates Rejected</span>
+            <p id="kpi-rej" class="font-headline text-headline-lg text-light-error tabular-nums" data-design-text-token="headline-lg">15</p>
+          </article>
+
+          <article class="p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col justify-between gap-1">
+            <span class="text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Interviews Scheduled</span>
+            <p id="kpi-vis" class="font-headline text-headline-lg text-whatsapp tabular-nums" data-design-text-token="headline-lg">79</p>
+          </article>
+          <article class="p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col justify-between gap-1">
+            <span class="text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Interviews Completed</span>
+            <p id="kpi-vic" class="font-headline text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">65</p>
+          </article>
+          <article class="p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col justify-between gap-1">
+            <span class="text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Final Selected</span>
+            <p id="kpi-fin" class="font-headline text-headline-lg text-success tabular-nums" data-design-text-token="headline-lg">46</p>
+          </article>
+          <article class="p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col justify-between gap-1">
+            <span class="text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Active Field Officers</span>
+            <p id="kpi-fos" class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">12</p>
+          </article>
+        </section>
+
+        <!-- Graphical Reports & Charts -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-stretch">
+          <!-- Funnel Chart -->
+          <article class="h-full p-gutter-lg rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col gap-4">
+            <header class="flex items-center justify-between border-b border-light-outline-variant pb-2">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Automated Pipeline Funnel</h2>
+              <span id="funnel-month-label" class="text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">December 2026</span>
+            </header>
+            <div class="flex flex-col gap-3">
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-body-sm"><span class="text-light-on-surface">1. Candidate Registration</span><span id="fn-1" class="font-mono tabular-nums text-light-primary">128 (100%)</span></div>
+                <div class="w-full h-3 rounded bg-light-surface-container-low overflow-hidden"><div class="h-full bg-light-primary w-full"></div></div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-body-sm"><span class="text-light-on-surface">2. HR Verified</span><span id="fn-2" class="font-mono tabular-nums text-light-primary">107 (84%)</span></div>
+                <div class="w-full h-3 rounded bg-light-surface-container-low overflow-hidden"><div class="h-full bg-light-primary w-5/6"></div></div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-body-sm"><span class="text-light-on-surface">3. Equifax Pass</span><span id="fn-3" class="font-mono tabular-nums text-success">86 (67%)</span></div>
+                <div class="w-full h-3 rounded bg-light-surface-container-low overflow-hidden"><div class="h-full bg-success w-2/3"></div></div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-body-sm"><span class="text-light-on-surface">4. Virtual Interviews Completed</span><span id="fn-4" class="font-mono tabular-nums text-whatsapp">65 (51%)</span></div>
+                <div class="w-full h-3 rounded bg-light-surface-container-low overflow-hidden"><div class="h-full bg-whatsapp w-1/2"></div></div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-body-sm"><span class="text-light-on-surface">5. Final Selected</span><span id="fn-5" class="font-mono tabular-nums text-success">46 (36%)</span></div>
+                <div class="w-full h-3 rounded bg-light-surface-container-low overflow-hidden"><div class="h-full bg-success w-1/3"></div></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Region Performance Chart -->
+          <article class="h-full p-gutter-lg rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col gap-4">
+            <header class="flex items-center justify-between border-b border-light-outline-variant pb-2">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Region Selection Yield</h2>
+              <span class="text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Top 4 Regions</span>
+            </header>
+            <div class="grid grid-cols-4 gap-3 items-end h-44 pt-4 px-2 border-b border-light-outline-variant">
+              <div class="flex flex-col items-center gap-1 h-full justify-end">
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums">18/42</span>
+                <div class="w-full max-w-12 rounded-t bg-light-primary h-32"></div>
+                <span class="text-label-sm text-light-on-surface-variant">Andheri</span>
+              </div>
+              <div class="flex flex-col items-center gap-1 h-full justify-end">
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums">14/36</span>
+                <div class="w-full max-w-12 rounded-t bg-light-primary-container h-24"></div>
+                <span class="text-label-sm text-light-on-surface-variant">Pune</span>
+              </div>
+              <div class="flex flex-col items-center gap-1 h-full justify-end">
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums">9/29</span>
+                <div class="w-full max-w-12 rounded-t bg-light-secondary h-16"></div>
+                <span class="text-label-sm text-light-on-surface-variant">Thane</span>
+              </div>
+              <div class="flex flex-col items-center gap-1 h-full justify-end">
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums">5/21</span>
+                <div class="w-full max-w-12 rounded-t bg-light-secondary h-12"></div>
+                <span class="text-label-sm text-light-on-surface-variant">Navi Mum</span>
+              </div>
+            </div>
+            <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Andheri West leads with 43% final selection yield across 42 registrations.</p>
+          </article>
+        </section>
+
+        <!-- Admin Controls: Budget & Attrition, Regions, Accounts, Security -->
+        <section class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-light-outline-variant pb-3">
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" onclick="setAdminTab(&#39;budget&#39;)" id="atab-budget" class="px-3 py-1.5 rounded bg-light-primary text-light-on-primary text-label-sm">Region Budget &amp; Attrition</button>
+              <button type="button" onclick="setAdminTab(&#39;branches&#39;)" id="atab-branches" class="px-3 py-1.5 rounded border border-light-outline-variant text-light-on-surface-variant text-label-sm">Regions &amp; Pincodes</button>
+              <button type="button" onclick="setAdminTab(&#39;accounts&#39;)" id="atab-accounts" class="px-3 py-1.5 rounded border border-light-outline-variant text-light-on-surface-variant text-label-sm">HR &amp; FO Accounts</button>
+              <button type="button" onclick="setAdminTab(&#39;security&#39;)" id="atab-security" class="px-3 py-1.5 rounded border border-light-outline-variant text-light-on-surface-variant text-label-sm">Security &amp; Audit</button>
+            </div>
+            <span id="admin-toast" class="text-body-sm text-warning" data-design-text-token="body-sm">Read-only mode: Admin login required to edit regions, budgets, or staff status.</span>
+          </div>
+
+          <div id="admin-tab-content" class="overflow-x-auto">
+            <!-- Populated by JS -->
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Admin Login Modal -->
+  <div id="admin-login-modal" hidden class="fixed inset-0 z-50 bg-black/40 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="admin-login-title">
+    <div class="w-full max-w-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-4">
+      <div class="flex items-start justify-between gap-2 border-b border-light-outline-variant pb-2">
+        <div>
+          <h2 id="admin-login-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Admin Authentication Required</h2>
+          <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Without Admin login, regions, budgets, and staff status are read-only.</p>
+        </div>
+        <button type="button" onclick="closeAdminLogin()" aria-label="Close login modal" class="w-8 h-8 rounded border border-light-outline-variant text-light-on-surface-variant flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <form onsubmit="submitAdminLogin(event)" class="flex flex-col gap-3">
+        <label class="flex flex-col gap-1">
+          <span class="text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Admin ID / Email</span>
+          <input id="admin-login-id" type="text" required value="admin@talentbridge.in" class="px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface">
+        </label>
+        <label class="flex flex-col gap-1">
+          <span class="text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Admin Password</span>
+          <input id="admin-login-pass" type="password" required value="Admin@2026" class="px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface">
+        </label>
+        <p id="admin-login-error" hidden class="text-body-sm text-light-error">Invalid Admin ID or password. Demo: admin@talentbridge.in / Admin@2026</p>
+        <div class="text-body-sm text-light-on-surface-variant bg-light-surface-container-low px-3 py-2 rounded border border-light-outline-variant">
+          Demo Admin: <span class="font-mono text-mono-sm text-light-primary">admin@talentbridge.in</span> · <span class="font-mono text-mono-sm text-light-primary">Admin@2026</span>
+        </div>
+        <div class="flex items-center justify-end gap-2 pt-1">
+          <button type="button" onclick="closeAdminLogin()" class="px-3 py-1.5 rounded border border-light-outline-variant text-label-sm text-light-on-surface-variant">Cancel</button>
+          <button type="submit" class="px-4 py-1.5 rounded bg-light-primary text-light-on-primary text-label-sm">Unlock Admin Mode</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const MONTH_STATS = {
+      '2026-12': { label: 'December 2026', reg: 128, dup: 9, pend: 21, ver: 107, eqp: 86, eqf: 9, sel: 95, rej: 15, vis: 79, vic: 65, fin: 46, fos: 12 },
+      '2026-11': { label: 'November 2026', reg: 114, dup: 6, pend: 8, ver: 106, eqp: 82, eqf: 11, sel: 88, rej: 18, vis: 74, vic: 62, fin: 41, fos: 11 },
+      '2026-10': { label: 'October 2026', reg: 96, dup: 5, pend: 4, ver: 92, eqp: 71, eqf: 8, sel: 75, rej: 17, vis: 63, vic: 54, fin: 35, fos: 10 },
+      'ALL': { label: 'All Months (Q4 2026)', reg: 338, dup: 20, pend: 33, ver: 305, eqp: 239, eqf: 28, sel: 258, rej: 50, vis: 216, vic: 181, fin: 122, fos: 12 }
+    };
+
+    const ACCOUNTS = [
+      { id: 'FO-1042', name: 'Vikram Deshpande', role: 'Field Officer', region: 'Andheri West', pincode: '400001', status: 'Active' },
+      { id: 'FO-1055', name: 'Rohan Kale', role: 'Field Officer', region: 'Pune Central', pincode: '411001', status: 'Active' },
+      { id: 'FO-1018', name: 'Meera Joshi', role: 'Field Officer', region: 'Thane Hub', pincode: '400601', status: 'Active' },
+      { id: 'FO-1071', name: 'Arjun Nair', role: 'Field Officer', region: 'Navi Mumbai', pincode: '400703', status: 'Inactive' },
+      { id: 'HR-201', name: 'Anita Nair', role: 'HR Verifier', region: 'HQ Mumbai', pincode: '400001', status: 'Active' }
+    ];
+
+    let REGIONS = [
+      { code: 'RG-MUM-01', name: 'Andheri West', district: 'Mumbai Suburban', pincode: '400053', foNo: 'FO-1042', foName: 'Vikram Deshpande', budget: 15, active: 12, attrition: 2 },
+      { code: 'RG-PUN-02', name: 'Pune Central', district: 'Pune', pincode: '411001', foNo: 'FO-1055', foName: 'Rohan Kale', budget: 12, active: 10, attrition: 1 },
+      { code: 'RG-THN-03', name: 'Thane Hub', district: 'Thane', pincode: '400601', foNo: 'FO-1018', foName: 'Meera Joshi', budget: 10, active: 8, attrition: 2 },
+      { code: 'RG-NVM-04', name: 'Navi Mumbai', district: 'Raigad', pincode: '400703', foNo: 'FO-1071', foName: 'Arjun Nair', budget: 8, active: 5, attrition: 3 }
+    ];
+
+    const AUDIT_LOG = [
+      { time: '14 Dec, 08:40', actor: 'System', action: 'Session started in Read-Only mode (Admin login required for edits)' }
+    ];
+
+    let isAdminAuthenticated = false;
+    let adminActor = '';
+    let activeAdminTab = 'budget';
+
+    function toggleMobileNav() {
+      const nav = document.getElementById('mobile-nav');
+      nav.hidden = !nav.hidden;
+    }
+
+    function openAdminLogin() {
+      document.getElementById('admin-login-error').hidden = true;
+      document.getElementById('admin-login-modal').hidden = false;
+    }
+
+    function closeAdminLogin() {
+      document.getElementById('admin-login-modal').hidden = true;
+    }
+
+    function handleAuthButton() {
+      if (isAdminAuthenticated) {
+        isAdminAuthenticated = false;
+        adminActor = '';
+        AUDIT_LOG.unshift({ time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }), actor: 'Admin', action: 'Locked Admin session (returned to Read-Only mode)' });
+        syncAuthUI();
+        document.getElementById('admin-toast').textContent = 'Admin session locked. All edits disabled until Admin signs in.';
+        document.getElementById('admin-toast').className = 'text-body-sm text-warning';
+        renderAdminData();
+      } else {
+        openAdminLogin();
+      }
+    }
+
+    function submitAdminLogin(e) {
+      e.preventDefault();
+      const id = document.getElementById('admin-login-id').value.trim().toLowerCase();
+      const pass = document.getElementById('admin-login-pass').value;
+      if ((id === 'admin@talentbridge.in' || id === 'admin-01') && pass === 'Admin@2026') {
+        isAdminAuthenticated = true;
+        adminActor = id;
+        closeAdminLogin();
+        AUDIT_LOG.unshift({ time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }), actor: adminActor, action: 'Admin authenticated — edit controls unlocked' });
+        syncAuthUI();
+        document.getElementById('admin-toast').textContent = 'Admin unlocked: You can now add, edit, or delete regions, budgets, and staff status.';
+        document.getElementById('admin-toast').className = 'text-body-sm text-success';
+        renderAdminData();
+      } else {
+        document.getElementById('admin-login-error').hidden = false;
+      }
+    }
+
+    function syncAuthUI() {
+      const btn = document.getElementById('admin-auth-btn');
+      const icon = document.getElementById('admin-auth-icon');
+      const label = document.getElementById('admin-auth-label');
+      if (isAdminAuthenticated) {
+        btn.className = 'inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full bg-success-container text-on-success-container text-label-sm';
+        icon.className = 'material-symbols-outlined text-title-sm text-success';
+        icon.textContent = 'verified_user';
+        label.textContent = 'Admin Unlocked · Lock';
+      } else {
+        btn.className = 'inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface text-label-sm hover:bg-light-surface-container';
+        icon.className = 'material-symbols-outlined text-title-sm text-warning';
+        icon.textContent = 'lock';
+        label.textContent = 'Admin Login';
+      }
+    }
+
+    function requireAdmin() {
+      if (isAdminAuthenticated) return true;
+      document.getElementById('admin-toast').textContent = 'Admin login required: Please sign in to add or edit details.';
+      document.getElementById('admin-toast').className = 'text-body-sm text-light-error';
+      openAdminLogin();
+      return false;
+    }
+
+    function setAdminTab(tab) {
+      activeAdminTab = tab;
+      ['budget', 'branches', 'accounts', 'security'].forEach(t => {
+        const b = document.getElementById('atab-' + t);
+        b.className = t === tab
+          ? 'px-3 py-1.5 rounded bg-light-primary text-light-on-primary text-label-sm'
+          : 'px-3 py-1.5 rounded border border-light-outline-variant text-light-on-surface-variant text-label-sm';
+      });
+      renderAdminData();
+    }
+
+    function adjustRegionBudget(code, delta) {
+      if (!requireAdmin()) return;
+      const rg = REGIONS.find(r => r.code === code);
+      if (!rg) return;
+      rg.budget = Math.max(1, rg.budget + delta);
+      AUDIT_LOG.unshift({ time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }), actor: adminActor, action: `Updated ${rg.name} budget to ${rg.budget}` });
+      document.getElementById('admin-toast').textContent = `${rg.name} budget updated to ${rg.budget}.`;
+      document.getElementById('admin-toast').className = 'text-body-sm text-light-primary';
+      renderAdminData();
+    }
+
+    function toggleAccountStatus(id) {
+      if (!requireAdmin()) return;
+      const acc = ACCOUNTS.find(a => a.id === id);
+      if (!acc) return;
+      const wasActive = acc.status === 'Active';
+      acc.status = wasActive ? 'Inactive' : 'Active';
+      const rg = REGIONS.find(r => r.name === acc.region);
+      if (rg) {
+        if (wasActive) {
+          rg.active = Math.max(0, rg.active - 1);
+          rg.attrition += 1;
+        } else {
+          rg.active += 1;
+        }
+      }
+      AUDIT_LOG.unshift({ time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }), actor: adminActor, action: `Marked ${acc.name} (${acc.id}) as ${acc.status}` });
+      document.getElementById('admin-toast').textContent = `${acc.name} (${acc.id}) marked ${acc.status}. Attrition updated.`;
+      document.getElementById('admin-toast').className = 'text-body-sm text-light-primary';
+      renderAdminData();
+    }
+
+    function addRegion(e) {
+      e.preventDefault();
+      if (!requireAdmin()) return;
+      const name = document.getElementById('new-br-name').value.trim();
+      const district = document.getElementById('new-br-dist').value.trim();
+      const pincode = document.getElementById('new-br-pin').value.trim();
+      const budget = parseInt(document.getElementById('new-br-budget').value, 10) || 10;
+      if (!name || !pincode) return;
+      const code = 'RG-NEW-' + String(REGIONS.length + 1).padStart(2, '0');
+      REGIONS.push({
+        code,
+        name, district: district || name, pincode, foNo: 'FO-1099', foName: 'Unassigned', budget, active: 0, attrition: 0
+      });
+      const sel = document.getElementById('admin-branch-filter');
+      const opt = document.createElement('option');
+      opt.value = name;
+      opt.textContent = name;
+      sel.appendChild(opt);
+      AUDIT_LOG.unshift({ time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }), actor: adminActor, action: `Added region ${name} (${pincode})` });
+      document.getElementById('admin-toast').textContent = `Admin added region "${name}" (${pincode}).`;
+      document.getElementById('admin-toast').className = 'text-body-sm text-light-primary';
+      renderAdminData();
+    }
+
+    function deleteRegion(code) {
+      if (!requireAdmin()) return;
+      const target = REGIONS.find(r => r.code === code);
+      REGIONS = REGIONS.filter(r => r.code !== code);
+      AUDIT_LOG.unshift({ time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }), actor: adminActor, action: `Deleted region ${target ? target.name : code}` });
+      document.getElementById('admin-toast').textContent = `Admin deleted region ${code}.`;
+      document.getElementById('admin-toast').className = 'text-body-sm text-light-primary';
+      renderAdminData();
+    }
+
+    function renderAdminData() {
+      const month = document.getElementById('admin-month-filter').value;
+      const region = document.getElementById('admin-branch-filter').value;
+      const base = MONTH_STATS[month] || MONTH_STATS['2026-12'];
+      const scale = region === 'ALL' ? 1 : 0.28;
+      const s = {
+        reg: Math.round(base.reg * scale),
+        dup: Math.round(base.dup * scale),
+        pend: Math.round(base.pend * scale),
+        ver: Math.round(base.ver * scale),
+        eqp: Math.round(base.eqp * scale),
+        eqf: Math.round(base.eqf * scale),
+        sel: Math.round(base.sel * scale),
+        rej: Math.round(base.rej * scale),
+        vis: Math.round(base.vis * scale),
+        vic: Math.round(base.vic * scale),
+        fin: Math.round(base.fin * scale),
+        fos: region === 'ALL' ? base.fos : 3
+      };
+
+      document.getElementById('kpi-reg').textContent = s.reg;
+      document.getElementById('kpi-dup').textContent = s.dup;
+      document.getElementById('kpi-pend').textContent = s.pend;
+      document.getElementById('kpi-ver').textContent = s.ver;
+      document.getElementById('kpi-eqp').textContent = s.eqp;
+      document.getElementById('kpi-eqf').textContent = s.eqf;
+      document.getElementById('kpi-sel').textContent = s.sel;
+      document.getElementById('kpi-rej').textContent = s.rej;
+      document.getElementById('kpi-vis').textContent = s.vis;
+      document.getElementById('kpi-vic').textContent = s.vic;
+      document.getElementById('kpi-fin').textContent = s.fin;
+      document.getElementById('kpi-fos').textContent = s.fos;
+      document.getElementById('funnel-month-label').textContent = base.label;
+      document.getElementById('fn-1').textContent = `${s.reg} (100%)`;
+      document.getElementById('fn-2').textContent = `${s.ver} (${Math.round((s.ver / (s.reg || 1)) * 100)}%)`;
+      document.getElementById('fn-3').textContent = `${s.eqp} (${Math.round((s.eqp / (s.reg || 1)) * 100)}%)`;
+      document.getElementById('fn-4').textContent = `${s.vic} (${Math.round((s.vic / (s.reg || 1)) * 100)}%)`;
+      document.getElementById('fn-5').textContent = `${s.fin} (${Math.round((s.fin / (s.reg || 1)) * 100)}%)`;
+
+      const box = document.getElementById('admin-tab-content');
+      if (activeAdminTab === 'budget') {
+        const filteredRg = region === 'ALL' ? REGIONS : REGIONS.filter(r => r.name === region);
+        const totBudget = filteredRg.reduce((a, r) => a + r.budget, 0);
+        const totActive = filteredRg.reduce((a, r) => a + r.active, 0);
+        const totAttr = filteredRg.reduce((a, r) => a + r.attrition, 0);
+        box.innerHTML = `<table class="w-full text-left border-collapse">
+          <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+            <tr>
+              <th class="px-3 py-2 text-label-sm text-light-on-surface-variant">Region</th>
+              <th class="px-3 py-2 text-label-sm text-light-on-surface-variant">FO Name &amp; No</th>
+              <th class="px-3 py-2 text-label-sm text-light-on-surface-variant">Budget</th>
+              <th class="px-3 py-2 text-label-sm text-light-on-surface-variant">Active</th>
+              <th class="px-3 py-2 text-label-sm text-light-on-surface-variant">Gap</th>
+              <th class="px-3 py-2 text-label-sm text-light-on-surface-variant">Attrition (Inactive)</th>
+              <th class="px-3 py-2 text-label-sm text-light-on-surface-variant">Admin Edit</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-light-outline-variant">
+            ${filteredRg.map(r => `<tr>
+              <td class="px-3 py-2 text-body-md text-light-on-surface">${r.name}</td>
+              <td class="px-3 py-2"><div class="text-body-sm text-light-on-surface">${r.foName}</div><div class="font-mono text-mono-sm text-light-primary">${r.foNo}</div></td>
+              <td class="px-3 py-2 font-mono text-mono-sm tabular-nums">${r.budget}</td>
+              <td class="px-3 py-2 font-mono text-mono-sm text-success tabular-nums">${r.active}</td>
+              <td class="px-3 py-2 font-mono text-mono-sm text-warning tabular-nums">${Math.max(0, r.budget - r.active)}</td>
+              <td class="px-3 py-2 font-mono text-mono-sm text-light-error tabular-nums">${r.attrition}</td>
+              <td class="px-3 py-2">${isAdminAuthenticated
+                ? `<div class="inline-flex items-center gap-1"><button type="button" onclick="adjustRegionBudget('${r.code}', -1)" class="px-2 py-0.5 rounded border border-light-outline-variant text-label-sm">-</button><button type="button" onclick="adjustRegionBudget('${r.code}', 1)" class="px-2 py-0.5 rounded border border-light-outline-variant text-label-sm text-light-primary">+</button></div>`
+                : `<button type="button" onclick="requireAdmin()" class="inline-flex items-center gap-1 px-2 py-0.5 rounded border border-light-outline-variant text-label-sm text-light-on-surface-variant"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">lock</span>Locked</button>`}</td>
+            </tr>`).join('')}
+            <tr class="bg-light-surface-container-low font-semibold">
+              <td class="px-3 py-2 text-label-lg" colspan="2">Overall Total</td>
+              <td class="px-3 py-2 font-mono text-mono-sm tabular-nums">${totBudget}</td>
+              <td class="px-3 py-2 font-mono text-mono-sm text-success tabular-nums">${totActive}</td>
+              <td class="px-3 py-2 font-mono text-mono-sm text-warning tabular-nums">${Math.max(0, totBudget - totActive)}</td>
+              <td class="px-3 py-2 font-mono text-mono-sm text-light-error tabular-nums">${totAttr}</td>
+              <td class="px-3 py-2 text-body-sm text-light-on-surface-variant">${isAdminAuthenticated ? 'Unlocked' : 'Admin Only'}</td>
+            </tr>
+          </tbody>
+        </table>`;
+      } else if (activeAdminTab === 'branches') {
+        box.innerHTML = `<div class="flex flex-col gap-3">
+          ${!isAdminAuthenticated ? `<div class="flex flex-wrap items-center justify-between gap-2 p-2.5 rounded border border-light-outline-variant bg-light-surface-container-low">
+            <span class="text-body-sm text-light-on-surface-variant">View-Only Mode: Only authenticated Admins can add or delete regions.</span>
+            <button type="button" onclick="openAdminLogin()" class="px-3 py-1 rounded bg-light-primary text-light-on-primary text-label-sm">Sign In as Admin</button>
+          </div>` : ''}
+          <form onsubmit="addRegion(event)" class="flex flex-wrap items-center gap-2 p-2.5 rounded border border-light-outline-variant bg-light-surface-container-low">
+            <input id="new-br-name" type="text" required ${isAdminAuthenticated ? '' : 'disabled'} placeholder="Region Name" class="px-2.5 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-sm disabled:opacity-60">
+            <input id="new-br-dist" type="text" ${isAdminAuthenticated ? '' : 'disabled'} placeholder="District" class="px-2.5 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-sm disabled:opacity-60">
+            <input id="new-br-pin" type="text" required maxlength="6" ${isAdminAuthenticated ? '' : 'disabled'} placeholder="Pincode" class="w-24 px-2.5 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm disabled:opacity-60">
+            <input id="new-br-budget" type="number" min="1" value="10" ${isAdminAuthenticated ? '' : 'disabled'} placeholder="Budget" class="w-20 px-2.5 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm disabled:opacity-60">
+            <button type="submit" class="px-3 py-1 rounded ${isAdminAuthenticated ? 'bg-light-primary text-light-on-primary' : 'border border-light-outline-variant text-light-on-surface-variant'} text-label-sm">${isAdminAuthenticated ? 'Add Region (Admin)' : 'Locked (Admin Only)'}</button>
+          </form>
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th class="px-3 py-2 text-label-sm text-light-on-surface-variant">Region Code</th>
+                <th class="px-3 py-2 text-label-sm text-light-on-surface-variant">Region Name</th>
+                <th class="px-3 py-2 text-label-sm text-light-on-surface-variant">District</th>
+                <th class="px-3 py-2 text-label-sm text-light-on-surface-variant">Pincode</th>
+                <th class="px-3 py-2 text-label-sm text-light-on-surface-variant">Admin Action</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant">
+              ${REGIONS.map(r => `<tr>
+                <td class="px-3 py-2 font-mono text-mono-sm text-light-primary">${r.code}</td>
+                <td class="px-3 py-2 text-body-md text-light-on-surface">${r.name}</td>
+                <td class="px-3 py-2 text-body-sm text-light-on-surface-variant">${r.district}</td>
+                <td class="px-3 py-2 font-mono text-mono-sm text-light-on-surface">${r.pincode}</td>
+                <td class="px-3 py-2">${isAdminAuthenticated
+                  ? `<button type="button" onclick="deleteRegion('${r.code}')" class="px-2.5 py-1 rounded border border-light-error text-light-error text-label-sm hover:bg-light-error-container">Delete</button>`
+                  : `<button type="button" onclick="requireAdmin()" class="px-2.5 py-1 rounded border border-light-outline-variant text-light-on-surface-variant text-label-sm">Locked</button>`}</td>
+              </tr>`).join('')}
+            </tbody>
+          </table>
+        </div>`;
+      } else if (activeAdminTab === 'accounts') {
+        box.innerHTML = `<table class="w-full text-left border-collapse">
+          <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+            <tr>
+              <th class="px-3 py-2 text-label-sm text-light-on-surface-variant">Account ID</th>
+              <th class="px-3 py-2 text-label-sm text-light-on-surface-variant">Name</th>
+              <th class="px-3 py-2 text-label-sm text-light-on-surface-variant">Role</th>
+              <th class="px-3 py-2 text-label-sm text-light-on-surface-variant">Region &amp; Pin</th>
+              <th class="px-3 py-2 text-label-sm text-light-on-surface-variant">Status</th>
+              <th class="px-3 py-2 text-label-sm text-light-on-surface-variant">Attrition Toggle</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-light-outline-variant">
+            ${ACCOUNTS.map(a => `<tr>
+              <td class="px-3 py-2 font-mono text-mono-sm text-light-primary">${a.id}</td>
+              <td class="px-3 py-2 text-body-md text-light-on-surface">${a.name}</td>
+              <td class="px-3 py-2 text-body-sm text-light-on-surface-variant">${a.role}</td>
+              <td class="px-3 py-2 text-body-sm text-light-on-surface">${a.region} (${a.pincode})</td>
+              <td class="px-3 py-2"><span class="inline-flex px-2 py-0.5 rounded-full ${a.status === 'Active' ? 'bg-success-container text-on-success-container' : 'bg-light-error-container text-light-on-error-container'} text-label-sm">${a.status}</span></td>
+              <td class="px-3 py-2">${isAdminAuthenticated
+                ? `<button type="button" onclick="toggleAccountStatus('${a.id}')" class="px-2.5 py-1 rounded border border-light-outline-variant text-label-sm text-light-primary hover:bg-light-surface-container-low">${a.status === 'Active' ? 'Make Inactive' : 'Reactivate'}</button>`
+                : `<button type="button" onclick="requireAdmin()" class="px-2.5 py-1 rounded border border-light-outline-variant text-label-sm text-light-on-surface-variant">Admin Locked</button>`}</td>
+            </tr>`).join('')}
+          </tbody>
+        </table>`;
+      } else {
+        box.innerHTML = `<div class="flex flex-col gap-3">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+            <div class="p-3 rounded border border-light-outline-variant bg-light-surface-container-low">
+              <div class="text-label-lg text-light-on-surface">Admin-Only Edit Lock</div>
+              <p class="text-body-sm text-light-on-surface-variant mt-1">Without Admin login, region add/delete, budget edits, and staff status toggles remain locked.</p>
+            </div>
+            <div class="p-3 rounded border border-light-outline-variant bg-light-surface-container-low">
+              <div class="text-label-lg text-light-on-surface">Aadhaar &amp; PAN Last-4 Policy</div>
+              <p class="text-body-sm text-light-on-surface-variant mt-1">Full 12-digit Aadhaar and 10-char PAN collection is blocked across all forms.</p>
+            </div>
+            <div class="p-3 rounded border border-light-outline-variant bg-light-surface-container-low">
+              <div class="text-label-lg text-light-on-surface">WhatsApp Business Templates</div>
+              <p class="text-body-sm text-light-on-surface-variant mt-1">24h, 2h, and 15m reminder templates active; calls initiated manually by HR.</p>
+            </div>
+          </div>
+          <div class="rounded border border-light-outline-variant overflow-hidden">
+            <div class="px-3 py-2 bg-light-surface-container-low border-b border-light-outline-variant text-label-sm text-light-on-surface-variant">Recent Admin Audit Log</div>
+            <div class="divide-y divide-light-outline-variant">
+              ${AUDIT_LOG.slice(0, 6).map(item => `<div class="px-3 py-2 flex items-center justify-between gap-2 text-body-sm">
+                <span class="text-light-on-surface">${item.action}</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant shrink-0">${item.actor} · ${item.time}</span>
+              </div>`).join('')}
+            </div>
+          </div>
+        </div>`;
+      }
+    }
+
+    syncAuthUI();
+    renderAdminData();
+  </script>
+
+
+</body></html>
